@@ -3,6 +3,6 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/Portfolio_v2/',
+  base: './',
   plugins: [react()],
 })

@@ -21,7 +21,8 @@ npm run lint
 O workflow do GitHub Actions compila o projeto e publica o conteúdo de `dist`
 automaticamente ao enviar alterações para a branch `main`. Nas configurações do
 repositório, em **Settings > Pages**, selecione **GitHub Actions** como origem
-da publicação.
+da publicação. O build usa caminhos relativos para funcionar tanto no endereço
+do GitHub Pages quanto no domínio personalizado.
 
 ## Componentes
 
