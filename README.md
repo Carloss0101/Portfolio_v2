@@ -16,6 +16,13 @@ npm run build
 npm run lint
 ```
 
+## Publicar no GitHub Pages
+
+O workflow do GitHub Actions compila o projeto e publica o conteúdo de `dist`
+automaticamente ao enviar alterações para a branch `main`. Nas configurações do
+repositório, em **Settings > Pages**, selecione **GitHub Actions** como origem
+da publicação.
+
 ## Componentes
 
 As seções do portfólio ficam em `src/components`. O hook `src/hooks/usePortfolioAnimations.js` controla as animações de rolagem e de entrada.
